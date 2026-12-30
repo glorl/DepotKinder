@@ -1,0 +1,78 @@
+{
+  "valuation_date": "2026-12-29",
+  "target_real_eur": 5000,
+  "inflation_rate": 0.02,
+  "planning_return": 0.05,
+  "legal_owner": "Georg",
+  "broker": "Flatex",
+  "children": [
+    {
+      "name": "Florin",
+      "parent": "Ursula",
+      "birth_date": "2020-02-02",
+      "total_invested_eur": 1315.92,
+      "cash_eur": 23.95,
+      "positions": [
+        {
+          "isin": "LU0629459743",
+          "wkn": "A1JA1R",
+          "units": 11.335873,
+          "market_value_eur": 2110.97
+        }
+      ]
+    },
+    {
+      "name": "Marian",
+      "parent": "Ursula",
+      "birth_date": "2021-10-07",
+      "total_invested_eur": 900,
+      "cash_eur": 0,
+      "positions": [
+        {
+          "isin": "LU0061928585",
+          "wkn": "974968",
+          "units": 4.173326,
+          "market_value_eur": 1067.5
+        }
+      ]
+    },
+    {
+      "name": "Anton",
+      "parent": "Georg",
+      "birth_date": "2022-02-13",
+      "total_invested_eur": 840,
+      "cash_eur": 12.34,
+      "positions": [
+        {
+          "isin": "LU0629459743",
+          "wkn": "A1JA1R",
+          "units": 5.834907,
+          "market_value_eur": 1086.23
+        }
+      ]
+    },
+    {
+      "name": "Carlo",
+      "parent": "Sofie",
+      "birth_date": "2023-01-24",
+      "total_invested_eur": 360,
+      "cash_eur": 4.95,
+      "positions": [
+        {
+          "isin": "LU0629459743",
+          "wkn": "A1JA1R",
+          "units": 2.3257,
+          "market_value_eur": 432.95
+        }
+      ]
+    },
+    {
+      "name": "Lennard",
+      "parent": "Georg",
+      "birth_date": "2025-02-04",
+      "total_invested_eur": 0,
+      "cash_eur": 0,
+      "positions": []
+    }
+  ]
+}
